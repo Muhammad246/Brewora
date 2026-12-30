@@ -6,6 +6,27 @@
 
 ---
 
+## 📱 Application Screenshots
+
+### Authentication
+
+| Login | Signup |
+|:---:|:---:|
+| <img src="docs/screenshots/login.png" width="250"> | <img src="docs/screenshots/signup.png" width="250"> |
+
+### Customer Experience
+
+| Beverage Menu | Shopping Cart | Order Confirmation |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/menu.png" width="230"> | <img src="docs/screenshots/cart.png" width="230"> | <img src="docs/screenshots/order_confirmation.png" width="230"> |
+
+### Administration & Notifications
+
+| Admin Dashboard | Push Notification |
+|:---:|:---:|
+| <img src="docs/screenshots/admin_dashboard.png" width="250"> | <img src="docs/screenshots/notification.png" width="250"> |
+
+
 ## 1. Project Overview
 
 Brewora is a production-ready specialty coffee and beverage ordering mobile application built with Flutter and Firebase. Developed as a comprehensive university Mobile Application Development (MAD) project across two assignments, Brewora integrates customer authentication, live Firebase Realtime Database menu synchronization, an interactive shopping cart with instant total calculation in PKR, order persistence, administrative business analytics, and Firebase Cloud Messaging (FCM) notifications.
@@ -159,3 +180,4 @@ flutter test test/unit/
 # Build debug APK
 flutter build apk --debug
 ```
+
