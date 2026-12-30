@@ -17,14 +17,14 @@
 ### Customer Experience
 
 | Beverage Menu | Order Confirmation |
-|:---:|:---:|:---:|
+|:---:|:---:|
 | <img src="docs/screenshots/menu.jpeg" width="230"> | <img src="docs/screenshots/order-confirmation.jpeg" width="230"> |
 
 ### Administration
 
 | Admin Dashboard |
-|:---:|:---:|
-| <img src="docs/screenshots/admin_dashboard.jpeg" width="250">
+|:---:|
+| <img src="docs/screenshots/admin-dashboard.jpeg" width="250">
 
 
 ## 1. Project Overview
