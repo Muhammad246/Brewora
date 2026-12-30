@@ -16,11 +16,11 @@
 
 ### Customer Experience
 
-| Beverage Menu | Shopping Cart | Order Confirmation |
+| Beverage Menu | Order Confirmation |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/menu.jpeg" width="230"> | <img src="docs/screenshots/order_confirmation.jpeg" width="230"> |
+| <img src="docs/screenshots/menu.jpeg" width="230"> | <img src="docs/screenshots/order-confirmation.jpeg" width="230"> |
 
-### Administration & Notifications
+### Administration
 
 | Admin Dashboard |
 |:---:|:---:|
