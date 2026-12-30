@@ -12,19 +12,19 @@
 
 | Login | Signup |
 |:---:|:---:|
-| <img src="docs/screenshots/login.png" width="250"> | <img src="docs/screenshots/signup.png" width="250"> |
+| <img src="docs/screenshots/Login.jpeg" width="250"> | <img src="docs/screenshots/Sign-Up.jpeg" width="250"> |
 
 ### Customer Experience
 
 | Beverage Menu | Shopping Cart | Order Confirmation |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/menu.png" width="230"> | <img src="docs/screenshots/cart.png" width="230"> | <img src="docs/screenshots/order_confirmation.png" width="230"> |
+| <img src="docs/screenshots/menu.jpeg" width="230"> | <img src="docs/screenshots/order_confirmation.jpeg" width="230"> |
 
 ### Administration & Notifications
 
-| Admin Dashboard | Push Notification |
+| Admin Dashboard |
 |:---:|:---:|
-| <img src="docs/screenshots/admin_dashboard.png" width="250"> | <img src="docs/screenshots/notification.png" width="250"> |
+| <img src="docs/screenshots/admin_dashboard.jpeg" width="250">
 
 
 ## 1. Project Overview
